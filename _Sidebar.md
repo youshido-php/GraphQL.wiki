@@ -1,6 +1,7 @@
 **Detailed Guide**
 * [[Getting Started|Home]]
 * [[Types and Fields]]
+* [[Recipes]]
 
 **References**
 * [[Star Wars example|https://github.com/Youshido/GraphQL/tree/master/Tests/StarWars]]
